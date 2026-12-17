@@ -29,8 +29,8 @@ m3.metric("Effective Fee %", f"{effective_pct:.2f}%")
 summary_text = (
     f"Gross: {gross:,.2f} | Net Payout: {net_payout:,.2f} | "
     f"Total Fees: {total_fee:,.2f} ({effective_pct:.2f}%)"
-)
-st.code(summary_text, language="text")
+
+st.info(summary_text)
 
 st.divider()
 
@@ -39,11 +39,11 @@ st.subheader("2. Recommended Tools & Platforms")
 
 tools = [
     {
-        "name": "Platform Option A",
+        "name": "Bybit",
         "category": "Payments & Transfers",
-        "note": "Good when you want fast settlement and clear fee visibility before confirming.",
-        "url": "https://example.com/?ref=YOUR_CODE",
-        "cta": "Open Platform A",
+        "note": "Low-fee crypto and derivatives exchange with clear fee visibility.",
+        "url": "https://www.bybit.com/invite?ref=XVWP7VP&medium=referral&utm_campaign=evergreen",
+        "cta": "Open Bybit",
     },
     {
         "name": "Platform Option B",
