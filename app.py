@@ -29,6 +29,7 @@ m3.metric("Effective Fee %", f"{effective_pct:.2f}%")
 summary_text = (
     f"Gross: {gross:,.2f} | Net Payout: {net_payout:,.2f} | "
     f"Total Fees: {total_fee:,.2f} ({effective_pct:.2f}%)"
+)
 
 st.info(summary_text)
 
