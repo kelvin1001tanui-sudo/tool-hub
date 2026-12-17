@@ -47,18 +47,18 @@ tools = [
         "cta": "Open Bybit",
     },
     {
-        "name": "Platform Option B",
+        "name": "Bybit (Secondary / Spreads)",
         "category": "Payments & Transfers",
-        "note": "Helpful for comparing exchange spreads or keeping recurring transfer logs.",
-        "url": "https://example.com/?ref=YOUR_CODE",
-        "cta": "Open Platform B",
+        "note": "Useful for checking maker/taker fees and execution spreads on trades.",
+        "url": "https://www.bybit.com/invite?ref=XVWP7VP&medium=referral&utm_campaign=evergreen",
+        "cta": "Open Bybit",
     },
     {
-        "name": "Tracking & Workspace Tool",
+        "name": "TradingView",
         "category": "Workflow & Tracking",
-        "note": "Useful for tracking monthly budgets, recurring renewals, and expense notes.",
-        "url": "https://example.com/?ref=YOUR_CODE",
-        "cta": "Open Tool",
+        "note": "Charts, alerts, and trade tracking to plan setups and review entries.",
+        "url": "https://www.tradingview.com/pricing/?share_your_love=kelvin1001tanui",
+        "cta": "Open TradingView",
     },
 ]
 
